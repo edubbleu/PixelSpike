@@ -1,0 +1,10 @@
+// Things built into PixelSpike.exe.
+
+// The manifest (24 is Windows' code for "manifest").
+1 24 "PixelSpike.manifest"
+
+// The program's icon (Shatter Enchantment as a glossy tile), shown in Explorer and the taskbar.
+1 ICON "PixelSpike.ico"
+
+// The same picture for the title bar (drawn there as a glossy tile; see DrawAppIcon in theme.h).
+104 RCDATA "icon.jpg"

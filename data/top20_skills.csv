@@ -1,0 +1,201 @@
+profession,rank,skill,skill_id,builds_using,profession_builds,pct_of_builds,matches_seen
+Warrior,1,Sprint,349,490,564,86.9,267
+Warrior,2,Flail (PvP),3464,474,564,84.0,259
+Warrior,3,Protector's Strike (PvP),3449,433,564,76.8,253
+Warrior,4,Hammer Bash,331,429,564,76.1,252
+Warrior,5,Crushing Blow,352,427,564,75.7,252
+Warrior,6,Auspicious Blow (PvP),3455,414,564,73.4,246
+Warrior,7,"""Coward!"" (PvP)",3456,403,564,71.5,242
+Warrior,8,Death's Charge,952,332,564,58.9,231
+Warrior,9,Death Pact Signet (PvP),2872,108,564,19.1,95
+Warrior,10,Gash,384,92,564,16.3,79
+Warrior,11,Hundred Blades (PvP),3444,92,564,16.3,78
+Warrior,12,Sun and Moon Slash,851,91,564,16.1,78
+Warrior,13,Sever Artery,382,89,564,15.8,78
+Warrior,14,Frenzy (PvP),3443,70,564,12.4,64
+Warrior,15,Hamstring,320,68,564,12.1,62
+Warrior,16,Rush,319,57,564,10.1,55
+Warrior,17,Bull's Strike,332,49,564,8.7,48
+Warrior,18,Resurrection Signet,2,26,564,4.6,26
+Warrior,19,Executioner's Strike,336,18,564,3.2,18
+Warrior,20,Decapitate,1696,18,564,3.2,18
+Ranger,1,Savage Shot,426,255,283,90.1,203
+Ranger,2,Rapid Fire,2068,247,283,87.3,195
+Ranger,3,Storm's Embrace,1474,241,283,85.2,191
+Ranger,4,Pin Down,392,238,283,84.1,190
+Ranger,5,Burning Arrow,1466,238,283,84.1,189
+Ranger,6,Marauder's Shot,908,222,283,78.4,184
+Ranger,7,Concussion Shot,408,206,283,72.8,177
+Ranger,8,Hunter's Shot,391,120,283,42.4,107
+Ranger,9,Antidote Signet,427,52,283,18.4,52
+Ranger,10,Resurrection Signet,2,44,283,15.5,38
+Ranger,11,Disrupting Shot,2143,27,283,9.5,27
+Ranger,12,Screaming Shot,1719,24,283,8.5,24
+Ranger,13,Feral Aggression,2142,20,283,7.1,12
+Ranger,14,Comfort Animal (PvP),3045,18,283,6.4,11
+Ranger,15,Run as One,811,17,283,6.0,9
+Ranger,16,Brutal Strike,444,14,283,4.9,10
+Ranger,17,Distracting Shot,399,13,283,4.6,12
+Ranger,18,Call of Protection,412,12,283,4.2,9
+Ranger,19,Natural Stride,1727,12,283,4.2,11
+Ranger,20,Lightning Reflexes (PvP),3141,12,283,4.2,11
+Monk,1,Guardian,258,965,1772,54.5,297
+Monk,2,Shielding Hands,299,822,1772,46.4,297
+Monk,3,Aura of Stability,2063,738,1772,41.6,282
+Monk,4,Spirit Bond (PvP),2892,682,1772,38.5,294
+Monk,5,Patient Spirit,2061,625,1772,35.3,298
+Monk,6,Purge Conditions,278,617,1772,34.8,262
+Monk,7,Cure Hex,2003,556,1772,31.4,297
+Monk,8,Storm's Embrace,1474,515,1772,29.1,246
+Monk,9,Aegis (PvP),2857,504,1772,28.4,278
+Monk,10,Vigorous Spirit,254,500,1772,28.2,291
+Monk,11,Life Sheath,1123,454,1772,25.6,276
+Monk,12,Reversal of Fortune,307,442,1772,24.9,274
+Monk,13,Purge Signet,295,428,1772,24.2,229
+Monk,14,Signet of Rejuvenation,887,420,1772,23.7,264
+Monk,15,Infuse Health,292,406,1772,22.9,256
+Monk,16,Healing Burst,1118,394,1772,22.2,261
+Monk,17,Reverse Hex,848,388,1772,21.9,220
+Monk,18,Enchanted Haste,1541,361,1772,20.4,205
+Monk,19,Shield Guardian (PvP),3454,356,1772,20.1,189
+Monk,20,Dismiss Condition,1691,319,1772,18.0,210
+Necromancer,1,Weaken Knees,822,96,168,57.1,88
+Necromancer,2,Soul Barbs,100,76,168,45.2,66
+Necromancer,3,Insidious Parasite,123,70,168,41.7,65
+Necromancer,4,Barbs,101,68,168,40.5,63
+Necromancer,5,Defile Defenses,2188,68,168,40.5,63
+Necromancer,6,Enfeeble (PvP),2859,66,168,39.3,61
+Necromancer,7,Resurrection Signet,2,57,168,33.9,38
+Necromancer,8,Faintheartedness,135,55,168,32.7,51
+Necromancer,9,Rip Enchantment,955,43,168,25.6,41
+Necromancer,10,Rising Bile,935,42,168,25.0,38
+Necromancer,11,Enchanted Haste,1541,41,168,24.4,39
+Necromancer,12,Signet of Twilight,1648,41,168,24.4,32
+Necromancer,13,Rotting Flesh,106,40,168,23.8,38
+Necromancer,14,Toxic Chill,1659,40,168,23.8,38
+Necromancer,15,Putrid Bile,2058,39,168,23.2,37
+Necromancer,16,Defile Flesh,129,31,168,18.5,29
+Necromancer,17,Vile Miasma,828,31,168,18.5,29
+Necromancer,18,Dash (PvP),3453,31,168,18.5,30
+Necromancer,19,Weaken Armor,159,28,168,16.7,28
+Necromancer,20,Enfeebling Blood (PvP),2885,26,168,15.5,26
+Mesmer,1,Shatter Enchantment,69,729,917,79.5,292
+Mesmer,2,Complicate,932,670,917,73.1,287
+Mesmer,3,Mind Wrack (PvP),2734,533,917,58.1,258
+Mesmer,4,Power Spike,23,500,917,54.5,267
+Mesmer,5,Energy Surge,39,476,917,51.9,241
+Mesmer,6,Energy Burn,42,350,917,38.2,219
+Mesmer,7,Enchanted Haste,1541,237,917,25.8,185
+Mesmer,8,Empathy (PvP),3151,217,917,23.7,167
+Mesmer,9,Power Leak,24,195,917,21.3,150
+Mesmer,10,Gaze of Contempt,766,181,917,19.7,154
+Mesmer,11,Cry of Frustration,57,172,917,18.8,140
+Mesmer,12,Shame,51,168,917,18.3,146
+Mesmer,13,Resurrection Signet,2,159,917,17.3,127
+Mesmer,14,Power Block,5,157,917,17.1,134
+Mesmer,15,Resurrect,305,147,917,16.0,134
+Mesmer,16,Blackout,29,130,917,14.2,110
+Mesmer,17,Ethereal Burden,45,124,917,13.5,107
+Mesmer,18,Kitah's Burden,1056,113,917,12.3,96
+Mesmer,19,Signet of Disruption,860,104,917,11.3,92
+Mesmer,20,Lyssa's Balance,877,95,917,10.4,86
+Elementalist,1,Air Attunement,225,225,454,49.6,110
+Elementalist,2,Lightning Strike,222,186,454,41.0,104
+Elementalist,3,Aura of Restoration (PvP),3375,171,454,37.7,72
+Elementalist,4,Invoke Lightning,1664,145,454,31.9,57
+Elementalist,5,Glyph of Elemental Power,198,118,454,26.0,49
+Elementalist,6,Water Attunement,208,111,454,24.4,97
+Elementalist,7,Fire Attunement,184,103,454,22.7,75
+Elementalist,8,Swirling Aura,233,101,454,22.2,89
+Elementalist,9,Glowing Gaze,1379,101,454,22.2,75
+Elementalist,10,Blinding Flash,220,97,454,21.4,69
+Elementalist,11,Immolate,191,96,454,21.1,72
+Elementalist,12,Teinai's Wind,1081,95,454,20.9,41
+Elementalist,13,Shell Shock,2059,95,454,20.9,60
+Elementalist,14,Armor of Mist,238,94,454,20.7,86
+Elementalist,15,"""Fall Back!"" (PvP)",3037,93,454,20.5,48
+Elementalist,16,Windborne Speed,160,91,454,20.0,76
+Elementalist,17,Mind Burn,185,90,454,19.8,67
+Elementalist,18,Resurrection Signet,2,88,454,19.4,61
+Elementalist,19,Blurred Vision,235,83,454,18.3,74
+Elementalist,20,Smoldering Embers,1090,77,454,17.0,66
+Assassin,1,Jagged Strike,782,30,46,65.2,19
+Assassin,2,Death Blossom (PvP),3061,29,46,63.0,19
+Assassin,3,Golden Fang Strike,1988,25,46,54.3,14
+Assassin,4,Way of the Assassin,1649,24,46,52.2,14
+Assassin,5,Critical Strike,1019,23,46,50.0,13
+Assassin,6,Fox Fangs (PvP),3251,19,46,41.3,16
+Assassin,7,Wild Strike (PvP),3252,15,46,32.6,10
+Assassin,8,Critical Eye,1018,14,46,30.4,9
+Assassin,9,Enduring Toxin,800,13,46,28.3,12
+Assassin,10,Mark of Insecurity,570,11,46,23.9,10
+Assassin,11,Mantis Touch,974,10,46,21.7,9
+Assassin,12,Caltrops,985,9,46,19.6,8
+Assassin,13,Enchanted Haste,1541,8,46,17.4,7
+Assassin,14,Vampiric Assault,1986,8,46,17.4,8
+Assassin,15,Impale,1033,7,46,15.2,7
+Assassin,16,Resurrection Signet,2,6,46,13.0,5
+Assassin,17,Conjure Flame,182,6,46,13.0,5
+Assassin,18,"""Fear Me!""",366,6,46,13.0,4
+Assassin,19,Disrupting Dagger,571,6,46,13.0,6
+Assassin,20,Iron Palm,786,6,46,13.0,6
+Ritualist,1,Spirit Light Weapon,1257,65,105,61.9,49
+Ritualist,2,Rejuvenation (PvP),3039,64,105,61.0,52
+Ritualist,3,Bloodsong (PvP),3019,59,105,56.2,48
+Ritualist,4,Lamentation,916,57,105,54.3,45
+Ritualist,5,Spirit Burn,919,54,105,51.4,43
+Ritualist,6,Renewing Surge,1478,54,105,51.4,45
+Ritualist,7,Essence Strike,1227,50,105,47.6,42
+Ritualist,8,Dash (PvP),3453,48,105,45.7,40
+Ritualist,9,Protective Was Kaolai,1219,33,105,31.4,33
+Ritualist,10,Wielder's Boon,1265,33,105,31.4,33
+Ritualist,11,Vengeful Weapon,964,30,105,28.6,30
+Ritualist,12,Weapon of Remedy,1752,30,105,28.6,30
+Ritualist,13,Resilient Weapon,787,26,105,24.8,26
+Ritualist,14,Soothing Memories,1233,26,105,24.8,26
+Ritualist,15,Storm's Embrace,1474,16,105,15.2,16
+Ritualist,16,Enchanted Haste,1541,15,105,14.3,15
+Ritualist,17,Gaze from Beyond,1245,12,105,11.4,9
+Ritualist,18,Spirit Siphon,1228,9,105,8.6,6
+Ritualist,19,Weapon of Warding (PvP),2893,9,105,8.6,9
+Ritualist,20,Sprint,349,8,105,7.6,8
+Paragon,1,Aggressive Refrain,1774,76,83,91.6,66
+Paragon,2,"""The Power Is Yours!""",1782,66,83,79.5,61
+Paragon,3,Mighty Throw (PvP),3442,57,83,68.7,50
+Paragon,4,Aria of Zeal,1562,49,83,59.0,48
+Paragon,5,"""Make Your Time!""",1779,41,83,49.4,37
+Paragon,6,Unblockable Throw,1550,37,83,44.6,33
+Paragon,7,Aria of Restoration,1566,32,83,38.6,31
+Paragon,8,Signet of Return (PvP),3030,30,83,36.1,28
+Paragon,9,Hasty Refrain,2075,29,83,34.9,29
+Paragon,10,Spear of Lightning,1551,23,83,27.7,22
+Paragon,11,"""They're on Fire!""",1597,19,83,22.9,19
+Paragon,12,Jagged Strike,782,18,83,21.7,18
+Paragon,13,"""Lead the Way!""",1590,18,83,21.7,18
+Paragon,14,Blazing Finale (PvP),3028,18,83,21.7,18
+Paragon,15,Death Blossom (PvP),3061,18,83,21.7,18
+Paragon,16,Golden Fang Strike,1988,15,83,18.1,15
+Paragon,17,"""Go for the Eyes!"" (PvP)",3026,14,83,16.9,14
+Paragon,18,Vicious Attack,1601,10,83,12.0,10
+Paragon,19,Weaken Armor,159,8,83,9.6,8
+Paragon,20,Chest Thumper,2074,7,83,8.4,7
+Dervish,1,Heart of Fury (PvP),3366,314,348,90.2,229
+Dervish,2,Harrier's Grasp (PvP),3468,277,348,79.6,205
+Dervish,3,Wearying Strike,1537,255,348,73.3,196
+Dervish,4,Harrier's Haste,1768,249,348,71.6,194
+Dervish,5,Avatar of Balthazar,1518,247,348,71.0,190
+Dervish,6,Rending Aura,1765,179,348,51.4,146
+Dervish,7,Test of Faith,1545,163,348,46.8,135
+Dervish,8,Death Pact Signet (PvP),2872,150,348,43.1,130
+Dervish,9,Mystic Corruption (PvP),3467,99,348,28.4,86
+Dervish,10,Mystic Twister,1491,56,348,16.1,55
+Dervish,11,Fleeting Stability (PvP),3470,55,348,15.8,42
+Dervish,12,Heart of Holy Flame,1507,36,348,10.3,35
+Dervish,13,Whirling Charge (PvP),3472,29,348,8.3,29
+Dervish,14,Aura Slicer (PvP),3473,29,348,8.3,27
+Dervish,15,Eremite's Zeal,1524,28,348,8.0,27
+Dervish,16,Avatar of Lyssa,1521,26,348,7.5,26
+Dervish,17,Lyssa's Haste (PvP),3348,26,348,7.5,24
+Dervish,18,Ebon Dust Aura,1760,24,348,6.9,19
+Dervish,19,Golden Lotus Strike,1026,21,348,6.0,17
+Dervish,20,Zealous Renewal,1763,21,348,6.0,20

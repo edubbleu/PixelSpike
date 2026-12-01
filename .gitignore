@@ -1,0 +1,14 @@
+# Only the source, the build files, the README and the skill data are kept in git.
+# Everything else in this folder stays on this computer only: your settings (PixelSpike.ini),
+# the log, your skill lists, the built PixelSpike.exe, backups, test copies and previews.
+/*
+!/.gitignore
+!/*.h
+!/PixelSpike.cpp
+!/build.bat
+!/PixelSpike.rc
+!/PixelSpike.manifest
+!/PixelSpike.ico
+!/icon.jpg
+!/README.md
+!/data/
